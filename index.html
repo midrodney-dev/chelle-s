@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chelle's | Made to Order Homestyle Meals</title>
+    <meta name="description"
+        content="Chelle's serves made-to-order homestyle meals including baked cheese and bacon, zucchini bread, creamy garlic chicken, and more. Comfort food made with love.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-icon">🍽️</span>
+            <div class="logo-text-group">
+                <span class="logo-name">Chelle's</span>
+                <span class="logo-tagline">MADE TO ORDER HOMESTYLE MEALS</span>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#how">How It Works</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="btn-primary" id="order-nav-btn">Place an Order</button>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-content">
+            <div class="badge">❤️ Made with Love, Served with Soul</div>
+            <h1 class="hero-title">Homestyle Comfort <br><span class="highlight">Made to Order</span></h1>
+            <p class="hero-subtitle">From our kitchen to your table — real home-cooked meals crafted from scratch with
+                premium ingredients. No preservatives, no shortcuts, just pure comfort.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary btn-large" id="explore-btn">View Full Menu</button>
+                <button class="btn-secondary btn-large">How to Order</button>
+            </div>
+        </div>
+        <div class="hero-image-wrapper">
+            <div class="glass-card floating" id="card-1">
+                <span class="card-emoji">🧑‍🍳</span>
+                <div>
+                    <p class="card-title">Made Fresh</p>
+                    <p class="card-desc">Every single order</p>
+                </div>
+            </div>
+            <div class="hero-image-frame">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Delicious homestyle meal" class="hero-img">
+            </div>
+            <div class="glass-card floating-delayed" id="card-2">
+                <span class="card-emoji">📦</span>
+                <div>
+                    <p class="card-title">Pickup & Delivery</p>
+                    <p class="card-desc">Available daily</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="menu" class="menu-section">
+        <div class="section-header">
+            <p class="section-tag">— What's Cooking —</p>
+            <h2>Our Signature Menu</h2>
+            <p class="section-desc">Every dish is prepared fresh when you order. No pre-made, no frozen — real homestyle
+                cooking.</p>
+        </div>
+
+        <div class="menu-grid">
+            <!-- Baked Cheese & Bacon -->
+            <div class="menu-card">
+                <div class="menu-img-container">
+                    <img src="https://images.unsplash.com/photo-1546549032-9571cd6b27df?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Baked Cheese and Bacon">
+                    <div class="card-badge">Fan Favorite</div>
+                </div>
+                <div class="menu-info">
+                    <div class="menu-header-row">
+                        <h3>Baked Cheese & Bacon</h3>
+                        <span class="price">$14</span>
+                    </div>
+                    <p>Golden baked mac and cheese loaded with crispy smoked bacon, a blend of three cheeses, and a
+                        buttery breadcrumb crust.</p>
+                    <button class="btn-order add-to-cart">Order Now</button>
+                </div>
+            </div>
+
+            <!-- Zucchini Bread -->
+            <div class="menu-card">
+                <div class="menu-img-container">
+                    <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Zucchini Bread">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-header-row">
+                        <h3>Zucchini Bread</h3>
+                        <span class="price">$10</span>
+                    </div>
+                    <p>Moist, warm-spiced zucchini bread made from scratch with fresh zucchini, cinnamon, nutmeg, and a
+                        hint of vanilla.</p>
+                    <button class="btn-order add-to-cart">Order Now</button>
+                </div>
+            </div>
+
+            <!-- Creamy Garlic Chicken -->
+            <div class="menu-card featured">
+                <div class="featured-label">Chef's Special</div>
+                <div class="menu-img-container">
+                    <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Creamy Garlic Chicken with Basmati Rice">
+                </div>
+                <div class="menu-info">
+                    <div class="menu-header-row">
+                        <h3>Creamy Garlic Chicken w/ Basmati</h3>
+                        <span class="price">$18</span>
+                    </div>
+                    <p>Tender pan-seared chicken smothered in a rich, creamy garlic parmesan sauce, served over fluffy
+                        basmati rice with herbs.</p>
+                    <button class="btn-order add-to-cart">Order Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how" class="how-section">
+        <div class="section-header">
+            <p class="section-tag">— Simple & Easy —</p>
+            <h2>How It Works</h2>
+        </div>
+        <div class="steps-grid">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Browse the Menu</h3>
+                <p>Check out our rotating selection of homestyle favorites — there's always something new.</p>
+            </div>
+            <div class="step-connector"></div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Place Your Order</h3>
+                <p>Call, text, or DM us on social media. We'll confirm your order and let you know the pickup time.</p>
+            </div>
+            <div class="step-connector"></div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Pick Up & Enjoy</h3>
+                <p>Swing by to pick up your fresh, hot, made-to-order meal. Local delivery also available!</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="cta-banner">
+        <div class="banner-glow"></div>
+        <div class="banner-content">
+            <p class="section-tag" style="color: rgba(255,255,255,0.7);">— Let's Eat —</p>
+            <h2>Ready to Order?</h2>
+            <p>Place your order today and let Chelle cook something special for you and your family.</p>
+            <div class="contact-cards">
+                <div class="contact-card">
+                    <span class="contact-icon">📞</span>
+                    <h4>Call or Text</h4>
+                    <p>(555) 234-5678</p>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-icon">📱</span>
+                    <h4>DM on Social</h4>
+                    <p>@ChellesKitchen</p>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-icon">📍</span>
+                    <h4>Pickup Location</h4>
+                    <p>123 Home St, Barkville</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <div class="logo-text-group">
+                        <span class="logo-name">Chelle's</span>
+                        <span class="logo-tagline">MADE TO ORDER HOMESTYLE MEALS</span>
+                    </div>
+                </div>
+                <p>Real food. Real flavor. Real love. Homestyle meals made from scratch, just for you.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Hours</h4>
+                <p>Mon–Fri: 11 AM – 7 PM</p>
+                <p>Saturday: 10 AM – 5 PM</p>
+                <p>Sunday: Closed</p>
+            </div>
+            <div class="footer-links">
+                <h4>Follow Us</h4>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">TikTok</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Chelle's Kitchen. Cooked with ❤️</p>
+        </div>
+    </footer>
+
+    <div class="toast-notification" id="cart-toast">Added to your order! 🍽️</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
